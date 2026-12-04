@@ -1,0 +1,19 @@
+services:
+  db:
+    image: postgres:18
+    environment:
+      POSTGRES_USER: flightpulse
+      POSTGRES_PASSWORD: ${FLIGHTPULSE_DB_PASSWORD:-flightpulse}
+      POSTGRES_DB: flightpulse
+    ports:
+      - "127.0.0.1:${FLIGHTPULSE_DB_PORT:-5433}:5432"
+    volumes:
+      - flightpulse_pg:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U flightpulse -d flightpulse"]
+      interval: 2s
+      timeout: 3s
+      retries: 15
+
+volumes:
+  flightpulse_pg:
