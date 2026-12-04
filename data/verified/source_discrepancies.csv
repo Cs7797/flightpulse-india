@@ -1,0 +1,6 @@
+month,grain,airline,airport,metric,source_month_later,value_later,unit,page_later,reference,method,source_month_original,value_original,page_original
+2026-05,airline,IndiaOne Air,,market_share,2026-06,0.0,percent,3,"Market share table, Market Share",pdf_table,2026-05,0.01,3
+2026-05,airline,IndiaOne Air,,market_share,2026-07,0.0,percent,3,"Market share table, Market Share",pdf_table,2026-05,0.01,3
+2026-05,airline,IndiaOne Air,,market_share,2026-08,0.0,percent,3,"Market share table, Market Share",pdf_table,2026-05,0.01,3
+2026-05,airline,IndiaOne Air,,market_share,2026-09,0.0,percent,3,"Market share table, Market Share",pdf_table,2026-05,0.01,3
+2026-05,airline,IndiaOne Air,,market_share,2026-10,0.0,percent,3,"Market share table, Market Share",pdf_table,2026-05,0.01,3

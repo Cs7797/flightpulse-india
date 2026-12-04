@@ -1,0 +1,223 @@
+month,airline,metric,source_month,value,unit,page,reference,method
+2026-05,Air India Group,cancellation,2026-05,0.39,percent,2,Cancellation Rate,pdf_chart
+2026-05,Air India Group,load_factor,2026-05,83.5,percent,17,"Table 1, passenger load factor",pdf_table
+2026-05,Air India Group,market_share,2026-05,25.6,percent,3,"Market share table, Market Share",pdf_table
+2026-05,Air India Group,otp,2026-05,74.5,percent,6,OTP at Ten Major Airports,pdf_chart
+2026-05,Air India Group,passengers,2026-05,39.33,lakh_passengers,3,"Market share table, Pax Carried",pdf_table
+2026-05,Akasa Air,cancellation,2026-05,0.14,percent,2,Cancellation Rate,pdf_chart
+2026-05,Akasa Air,load_factor,2026-05,92.5,percent,17,"Table 1, passenger load factor",pdf_table
+2026-05,Akasa Air,market_share,2026-05,5.8,percent,3,"Market share table, Market Share",pdf_table
+2026-05,Akasa Air,otp,2026-05,78.3,percent,6,OTP at Ten Major Airports,pdf_chart
+2026-05,Akasa Air,passengers,2026-05,8.9,lakh_passengers,3,"Market share table, Pax Carried",pdf_table
+2026-05,Alliance Air,cancellation,2026-05,4.29,percent,2,Cancellation Rate,pdf_chart
+2026-05,Alliance Air,load_factor,2026-05,61.2,percent,17,"Table 1, passenger load factor",pdf_table
+2026-05,Alliance Air,market_share,2026-05,0.3,percent,3,"Market share table, Market Share",pdf_table
+2026-05,Alliance Air,otp,2026-05,70.5,percent,6,OTP at Ten Major Airports,pdf_chart
+2026-05,Alliance Air,passengers,2026-05,0.5,lakh_passengers,3,"Market share table, Pax Carried",pdf_table
+2026-05,FLY91,cancellation,2026-05,1.74,percent,2,Cancellation Rate,pdf_chart
+2026-05,FLY91,load_factor,2026-05,69.3,percent,17,"Table 1, passenger load factor",pdf_table
+2026-05,FLY91,market_share,2026-05,0.4,percent,3,"Market share table, Market Share",pdf_table
+2026-05,FLY91,passengers,2026-05,0.54,lakh_passengers,3,"Market share table, Pax Carried",pdf_table
+2026-05,IndiGo,cancellation,2026-05,0.36,percent,2,Cancellation Rate,pdf_chart
+2026-05,IndiGo,load_factor,2026-05,86.4,percent,17,"Table 1, passenger load factor",pdf_table
+2026-05,IndiGo,market_share,2026-05,64.9,percent,3,"Market share table, Market Share",pdf_table
+2026-05,IndiGo,otp,2026-05,82.8,percent,6,OTP at Ten Major Airports,pdf_chart
+2026-05,IndiGo,passengers,2026-05,99.91,lakh_passengers,3,"Market share table, Pax Carried",pdf_table
+2026-05,IndiaOne Air,cancellation,2026-05,5.58,percent,2,Cancellation Rate,pdf_chart
+2026-05,IndiaOne Air,load_factor,2026-05,53.5,percent,17,"Table 1, passenger load factor",pdf_table
+2026-05,IndiaOne Air,market_share,2026-05,0.01,percent,3,"Market share table, Market Share",pdf_table
+2026-05,IndiaOne Air,passengers,2026-05,0.02,lakh_passengers,3,"Market share table, Pax Carried",pdf_table
+2026-05,SpiceJet,cancellation,2026-05,4.04,percent,2,Cancellation Rate,pdf_chart
+2026-05,SpiceJet,load_factor,2026-05,87.4,percent,17,"Table 1, passenger load factor",pdf_table
+2026-05,SpiceJet,market_share,2026-05,2.5,percent,3,"Market share table, Market Share",pdf_table
+2026-05,SpiceJet,otp,2026-05,26.5,percent,6,OTP at Ten Major Airports,pdf_chart
+2026-05,SpiceJet,passengers,2026-05,3.86,lakh_passengers,3,"Market share table, Pax Carried",pdf_table
+2026-05,Star Air,cancellation,2026-05,0.83,percent,2,Cancellation Rate,pdf_chart
+2026-05,Star Air,load_factor,2026-05,76.1,percent,17,"Table 1, passenger load factor",pdf_table
+2026-05,Star Air,market_share,2026-05,0.5,percent,3,"Market share table, Market Share",pdf_table
+2026-05,Star Air,passengers,2026-05,0.83,lakh_passengers,3,"Market share table, Pax Carried",pdf_table
+2026-06,Air India Group,cancellation,2026-06,0.49,percent,2,Cancellation Rate,pdf_chart
+2026-06,Air India Group,load_factor,2026-06,85.5,percent,17,"Table 1, passenger load factor",pdf_table
+2026-06,Air India Group,market_share,2026-06,23.9,percent,3,"Market share table, Market Share",pdf_table
+2026-06,Air India Group,otp,2026-06,85.9,percent,6,OTP at Ten Major Airports,pdf_chart
+2026-06,Air India Group,passengers,2026-06,32.22,lakh_passengers,3,"Market share table, Pax Carried",pdf_table
+2026-06,Akasa Air,cancellation,2026-06,0.2,percent,2,Cancellation Rate,pdf_chart
+2026-06,Akasa Air,load_factor,2026-06,92.2,percent,17,"Table 1, passenger load factor",pdf_table
+2026-06,Akasa Air,market_share,2026-06,6.4,percent,3,"Market share table, Market Share",pdf_table
+2026-06,Akasa Air,otp,2026-06,82.7,percent,6,OTP at Ten Major Airports,pdf_chart
+2026-06,Akasa Air,passengers,2026-06,8.61,lakh_passengers,3,"Market share table, Pax Carried",pdf_table
+2026-06,Alliance Air,cancellation,2026-06,6.0,percent,2,Cancellation Rate,pdf_chart
+2026-06,Alliance Air,load_factor,2026-06,61.7,percent,17,"Table 1, passenger load factor",pdf_table
+2026-06,Alliance Air,market_share,2026-06,0.4,percent,3,"Market share table, Market Share",pdf_table
+2026-06,Alliance Air,otp,2026-06,74.7,percent,6,OTP at Ten Major Airports,pdf_chart
+2026-06,Alliance Air,passengers,2026-06,0.51,lakh_passengers,3,"Market share table, Pax Carried",pdf_table
+2026-06,FLY91,cancellation,2026-06,4.15,percent,2,Cancellation Rate,pdf_chart
+2026-06,FLY91,load_factor,2026-06,73.2,percent,17,"Table 1, passenger load factor",pdf_table
+2026-06,FLY91,market_share,2026-06,0.4,percent,3,"Market share table, Market Share",pdf_table
+2026-06,FLY91,passengers,2026-06,0.57,lakh_passengers,3,"Market share table, Pax Carried",pdf_table
+2026-06,IndiGo,cancellation,2026-06,0.2,percent,2,Cancellation Rate,pdf_chart
+2026-06,IndiGo,load_factor,2026-06,85.1,percent,17,"Table 1, passenger load factor",pdf_table
+2026-06,IndiGo,market_share,2026-06,66.3,percent,3,"Market share table, Market Share",pdf_table
+2026-06,IndiGo,otp,2026-06,89.4,percent,6,OTP at Ten Major Airports,pdf_chart
+2026-06,IndiGo,passengers,2026-06,89.2,lakh_passengers,3,"Market share table, Pax Carried",pdf_table
+2026-06,IndiaOne Air,cancellation,2026-06,16.43,percent,2,Cancellation Rate,pdf_chart
+2026-06,IndiaOne Air,load_factor,2026-06,59.3,percent,17,"Table 1, passenger load factor",pdf_table
+2026-06,IndiaOne Air,market_share,2026-06,0.0,percent,3,"Market share table, Market Share",pdf_table
+2026-06,IndiaOne Air,passengers,2026-06,0.02,lakh_passengers,3,"Market share table, Pax Carried",pdf_table
+2026-06,SpiceJet,cancellation,2026-06,6.23,percent,2,Cancellation Rate,pdf_chart
+2026-06,SpiceJet,load_factor,2026-06,87.8,percent,17,"Table 1, passenger load factor",pdf_table
+2026-06,SpiceJet,market_share,2026-06,1.9,percent,3,"Market share table, Market Share",pdf_table
+2026-06,SpiceJet,otp,2026-06,33.5,percent,6,OTP at Ten Major Airports,pdf_chart
+2026-06,SpiceJet,passengers,2026-06,2.63,lakh_passengers,3,"Market share table, Pax Carried",pdf_table
+2026-06,Star Air,cancellation,2026-06,1.02,percent,2,Cancellation Rate,pdf_chart
+2026-06,Star Air,load_factor,2026-06,75.0,percent,17,"Table 1, passenger load factor",pdf_table
+2026-06,Star Air,market_share,2026-06,0.7,percent,3,"Market share table, Market Share",pdf_table
+2026-06,Star Air,passengers,2026-06,0.89,lakh_passengers,3,"Market share table, Pax Carried",pdf_table
+2026-07,Air India Group,cancellation,2026-07,0.41,percent,2,Cancellation Rate,pdf_chart
+2026-07,Air India Group,load_factor,2026-07,83.2,percent,17,"Table 1, passenger load factor",pdf_table
+2026-07,Air India Group,market_share,2026-07,24.0,percent,3,"Market share table, Market Share",pdf_table
+2026-07,Air India Group,otp,2026-07,88.5,percent,6,OTP at Ten Major Airports,pdf_chart
+2026-07,Air India Group,passengers,2026-07,28.75,lakh_passengers,3,"Market share table, Pax Carried",pdf_table
+2026-07,Akasa Air,cancellation,2026-07,0.0,percent,2,Cancellation Rate,pdf_chart
+2026-07,Akasa Air,load_factor,2026-07,91.9,percent,17,"Table 1, passenger load factor",pdf_table
+2026-07,Akasa Air,market_share,2026-07,5.5,percent,3,"Market share table, Market Share",pdf_table
+2026-07,Akasa Air,otp,2026-07,90.8,percent,6,OTP at Ten Major Airports,pdf_chart
+2026-07,Akasa Air,passengers,2026-07,6.65,lakh_passengers,3,"Market share table, Pax Carried",pdf_table
+2026-07,Alliance Air,cancellation,2026-07,3.76,percent,2,Cancellation Rate,pdf_chart
+2026-07,Alliance Air,load_factor,2026-07,59.5,percent,17,"Table 1, passenger load factor",pdf_table
+2026-07,Alliance Air,market_share,2026-07,0.4,percent,3,"Market share table, Market Share",pdf_table
+2026-07,Alliance Air,otp,2026-07,76.0,percent,6,OTP at Ten Major Airports,pdf_chart
+2026-07,Alliance Air,passengers,2026-07,0.5,lakh_passengers,3,"Market share table, Pax Carried",pdf_table
+2026-07,FLY91,cancellation,2026-07,0.0,percent,2,Cancellation Rate,pdf_chart
+2026-07,FLY91,load_factor,2026-07,74.7,percent,17,"Table 1, passenger load factor",pdf_table
+2026-07,FLY91,market_share,2026-07,0.5,percent,3,"Market share table, Market Share",pdf_table
+2026-07,FLY91,passengers,2026-07,0.56,lakh_passengers,3,"Market share table, Pax Carried",pdf_table
+2026-07,IndiGo,cancellation,2026-07,0.31,percent,2,Cancellation Rate,pdf_chart
+2026-07,IndiGo,load_factor,2026-07,82.4,percent,17,"Table 1, passenger load factor",pdf_table
+2026-07,IndiGo,market_share,2026-07,67.4,percent,3,"Market share table, Market Share",pdf_table
+2026-07,IndiGo,otp,2026-07,91.2,percent,6,OTP at Ten Major Airports,pdf_chart
+2026-07,IndiGo,passengers,2026-07,80.82,lakh_passengers,3,"Market share table, Pax Carried",pdf_table
+2026-07,IndiaOne Air,cancellation,2026-07,15.44,percent,2,Cancellation Rate,pdf_chart
+2026-07,IndiaOne Air,load_factor,2026-07,44.5,percent,17,"Table 1, passenger load factor",pdf_table
+2026-07,IndiaOne Air,market_share,2026-07,0.0,percent,3,"Market share table, Market Share",pdf_table
+2026-07,IndiaOne Air,passengers,2026-07,0.01,lakh_passengers,3,"Market share table, Pax Carried",pdf_table
+2026-07,SpiceJet,cancellation,2026-07,8.58,percent,2,Cancellation Rate,pdf_chart
+2026-07,SpiceJet,load_factor,2026-07,84.1,percent,17,"Table 1, passenger load factor",pdf_table
+2026-07,SpiceJet,market_share,2026-07,1.6,percent,3,"Market share table, Market Share",pdf_table
+2026-07,SpiceJet,otp,2026-07,34.6,percent,6,OTP at Ten Major Airports,pdf_chart
+2026-07,SpiceJet,passengers,2026-07,1.87,lakh_passengers,3,"Market share table, Pax Carried",pdf_table
+2026-07,Star Air,cancellation,2026-07,0.95,percent,2,Cancellation Rate,pdf_chart
+2026-07,Star Air,load_factor,2026-07,74.3,percent,17,"Table 1, passenger load factor",pdf_table
+2026-07,Star Air,market_share,2026-07,0.7,percent,3,"Market share table, Market Share",pdf_table
+2026-07,Star Air,passengers,2026-07,0.83,lakh_passengers,3,"Market share table, Pax Carried",pdf_table
+2026-08,Air India Group,cancellation,2026-08,1.14,percent,2,Cancellation Rate,pdf_chart
+2026-08,Air India Group,load_factor,2026-08,77.0,percent,17,"Table 1, passenger load factor",pdf_table
+2026-08,Air India Group,market_share,2026-08,26.7,percent,3,"Market share table, Market Share",pdf_table
+2026-08,Air India Group,otp,2026-08,83.9,percent,6,OTP at Ten Major Airports,pdf_chart
+2026-08,Air India Group,passengers,2026-08,32.32,lakh_passengers,3,"Market share table, Pax Carried",pdf_table
+2026-08,Akasa Air,cancellation,2026-08,0.07,percent,2,Cancellation Rate,pdf_chart
+2026-08,Akasa Air,load_factor,2026-08,87.6,percent,17,"Table 1, passenger load factor",pdf_table
+2026-08,Akasa Air,market_share,2026-08,5.5,percent,3,"Market share table, Market Share",pdf_table
+2026-08,Akasa Air,otp,2026-08,90.5,percent,6,OTP at Ten Major Airports,pdf_chart
+2026-08,Akasa Air,passengers,2026-08,6.68,lakh_passengers,3,"Market share table, Pax Carried",pdf_table
+2026-08,Alliance Air,cancellation,2026-08,4.58,percent,2,Cancellation Rate,pdf_chart
+2026-08,Alliance Air,load_factor,2026-08,58.8,percent,17,"Table 1, passenger load factor",pdf_table
+2026-08,Alliance Air,market_share,2026-08,0.5,percent,3,"Market share table, Market Share",pdf_table
+2026-08,Alliance Air,otp,2026-08,71.8,percent,6,OTP at Ten Major Airports,pdf_chart
+2026-08,Alliance Air,passengers,2026-08,0.57,lakh_passengers,3,"Market share table, Pax Carried",pdf_table
+2026-08,FLY91,cancellation,2026-08,1.35,percent,2,Cancellation Rate,pdf_chart
+2026-08,FLY91,load_factor,2026-08,75.0,percent,17,"Table 1, passenger load factor",pdf_table
+2026-08,FLY91,market_share,2026-08,0.5,percent,3,"Market share table, Market Share",pdf_table
+2026-08,FLY91,passengers,2026-08,0.58,lakh_passengers,3,"Market share table, Pax Carried",pdf_table
+2026-08,IndiGo,cancellation,2026-08,0.33,percent,2,Cancellation Rate,pdf_chart
+2026-08,IndiGo,load_factor,2026-08,79.2,percent,17,"Table 1, passenger load factor",pdf_table
+2026-08,IndiGo,market_share,2026-08,65.0,percent,3,"Market share table, Market Share",pdf_table
+2026-08,IndiGo,otp,2026-08,91.5,percent,6,OTP at Ten Major Airports,pdf_chart
+2026-08,IndiGo,passengers,2026-08,78.87,lakh_passengers,3,"Market share table, Pax Carried",pdf_table
+2026-08,IndiaOne Air,cancellation,2026-08,10.6,percent,2,Cancellation Rate,pdf_chart
+2026-08,IndiaOne Air,load_factor,2026-08,47.5,percent,17,"Table 1, passenger load factor",pdf_table
+2026-08,IndiaOne Air,market_share,2026-08,0.0,percent,3,"Market share table, Market Share",pdf_table
+2026-08,IndiaOne Air,passengers,2026-08,0.01,lakh_passengers,3,"Market share table, Pax Carried",pdf_table
+2026-08,SpiceJet,cancellation,2026-08,20.92,percent,2,Cancellation Rate,pdf_chart
+2026-08,SpiceJet,load_factor,2026-08,79.9,percent,17,"Table 1, passenger load factor",pdf_table
+2026-08,SpiceJet,market_share,2026-08,1.2,percent,3,"Market share table, Market Share",pdf_table
+2026-08,SpiceJet,otp,2026-08,17.9,percent,6,OTP at Ten Major Airports,pdf_chart
+2026-08,SpiceJet,passengers,2026-08,1.4,lakh_passengers,3,"Market share table, Pax Carried",pdf_table
+2026-08,Star Air,cancellation,2026-08,0.9,percent,2,Cancellation Rate,pdf_chart
+2026-08,Star Air,load_factor,2026-08,73.6,percent,17,"Table 1, passenger load factor",pdf_table
+2026-08,Star Air,market_share,2026-08,0.7,percent,3,"Market share table, Market Share",pdf_table
+2026-08,Star Air,passengers,2026-08,0.84,lakh_passengers,3,"Market share table, Pax Carried",pdf_table
+2026-09,Air India Group,cancellation,2026-09,1.76,percent,2,Cancellation Rate,pdf_chart
+2026-09,Air India Group,load_factor,2026-09,79.9,percent,17,"Table 1, passenger load factor",pdf_table
+2026-09,Air India Group,market_share,2026-09,26.8,percent,3,"Market share table, Market Share",pdf_table
+2026-09,Air India Group,otp,2026-09,81.7,percent,6,OTP at Ten Major Airports,pdf_chart
+2026-09,Air India Group,passengers,2026-09,31.65,lakh_passengers,3,"Market share table, Pax Carried",pdf_table
+2026-09,Akasa Air,cancellation,2026-09,0.05,percent,2,Cancellation Rate,pdf_chart
+2026-09,Akasa Air,load_factor,2026-09,88.1,percent,17,"Table 1, passenger load factor",pdf_table
+2026-09,Akasa Air,market_share,2026-09,5.6,percent,3,"Market share table, Market Share",pdf_table
+2026-09,Akasa Air,otp,2026-09,90.8,percent,6,OTP at Ten Major Airports,pdf_chart
+2026-09,Akasa Air,passengers,2026-09,6.64,lakh_passengers,3,"Market share table, Pax Carried",pdf_table
+2026-09,Alliance Air,cancellation,2026-09,4.55,percent,2,Cancellation Rate,pdf_chart
+2026-09,Alliance Air,load_factor,2026-09,59.0,percent,17,"Table 1, passenger load factor",pdf_table
+2026-09,Alliance Air,market_share,2026-09,0.4,percent,3,"Market share table, Market Share",pdf_table
+2026-09,Alliance Air,otp,2026-09,75.0,percent,6,OTP at Ten Major Airports,pdf_chart
+2026-09,Alliance Air,passengers,2026-09,0.49,lakh_passengers,3,"Market share table, Pax Carried",pdf_table
+2026-09,FLY91,cancellation,2026-09,2.5,percent,2,Cancellation Rate,pdf_chart
+2026-09,FLY91,load_factor,2026-09,77.6,percent,17,"Table 1, passenger load factor",pdf_table
+2026-09,FLY91,market_share,2026-09,0.5,percent,3,"Market share table, Market Share",pdf_table
+2026-09,FLY91,passengers,2026-09,0.62,lakh_passengers,3,"Market share table, Pax Carried",pdf_table
+2026-09,IndiGo,cancellation,2026-09,0.41,percent,2,Cancellation Rate,pdf_chart
+2026-09,IndiGo,load_factor,2026-09,81.1,percent,17,"Table 1, passenger load factor",pdf_table
+2026-09,IndiGo,market_share,2026-09,65.4,percent,3,"Market share table, Market Share",pdf_table
+2026-09,IndiGo,otp,2026-09,91.1,percent,6,OTP at Ten Major Airports,pdf_chart
+2026-09,IndiGo,passengers,2026-09,77.3,lakh_passengers,3,"Market share table, Pax Carried",pdf_table
+2026-09,IndiaOne Air,cancellation,2026-09,15.56,percent,2,Cancellation Rate,pdf_chart
+2026-09,IndiaOne Air,load_factor,2026-09,54.3,percent,17,"Table 1, passenger load factor",pdf_table
+2026-09,IndiaOne Air,market_share,2026-09,0.0,percent,3,"Market share table, Market Share",pdf_table
+2026-09,IndiaOne Air,passengers,2026-09,0.01,lakh_passengers,3,"Market share table, Pax Carried",pdf_table
+2026-09,SpiceJet,cancellation,2026-09,20.29,percent,2,Cancellation Rate,pdf_chart
+2026-09,SpiceJet,load_factor,2026-09,78.8,percent,17,"Table 1, passenger load factor",pdf_table
+2026-09,SpiceJet,market_share,2026-09,0.6,percent,3,"Market share table, Market Share",pdf_table
+2026-09,SpiceJet,otp,2026-09,16.6,percent,6,OTP at Ten Major Airports,pdf_chart
+2026-09,SpiceJet,passengers,2026-09,0.73,lakh_passengers,3,"Market share table, Pax Carried",pdf_table
+2026-09,Star Air,cancellation,2026-09,0.95,percent,2,Cancellation Rate,pdf_chart
+2026-09,Star Air,load_factor,2026-09,73.9,percent,17,"Table 1, passenger load factor",pdf_table
+2026-09,Star Air,market_share,2026-09,0.7,percent,3,"Market share table, Market Share",pdf_table
+2026-09,Star Air,passengers,2026-09,0.79,lakh_passengers,3,"Market share table, Pax Carried",pdf_table
+2026-10,Air India Group,cancellation,2026-10,0.75,percent,2,Cancellation Rate,pdf_chart
+2026-10,Air India Group,load_factor,2026-10,79.6,percent,17,"Table 1, passenger load factor",pdf_table
+2026-10,Air India Group,market_share,2026-10,24.5,percent,3,"Market share table, Market Share",pdf_table
+2026-10,Air India Group,otp,2026-10,82.3,percent,6,OTP at Ten Major Airports,pdf_chart
+2026-10,Air India Group,passengers,2026-10,32.63,lakh_passengers,3,"Market share table, Pax Carried",pdf_table
+2026-10,Akasa Air,cancellation,2026-10,0.13,percent,2,Cancellation Rate,pdf_chart
+2026-10,Akasa Air,load_factor,2026-10,87.1,percent,17,"Table 1, passenger load factor",pdf_table
+2026-10,Akasa Air,market_share,2026-10,6.7,percent,3,"Market share table, Market Share",pdf_table
+2026-10,Akasa Air,otp,2026-10,85.9,percent,6,OTP at Ten Major Airports,pdf_chart
+2026-10,Akasa Air,passengers,2026-10,8.93,lakh_passengers,3,"Market share table, Pax Carried",pdf_table
+2026-10,Alliance Air,cancellation,2026-10,4.01,percent,2,Cancellation Rate,pdf_chart
+2026-10,Alliance Air,load_factor,2026-10,63.0,percent,17,"Table 1, passenger load factor",pdf_table
+2026-10,Alliance Air,market_share,2026-10,0.3,percent,3,"Market share table, Market Share",pdf_table
+2026-10,Alliance Air,otp,2026-10,56.7,percent,6,OTP at Ten Major Airports,pdf_chart
+2026-10,Alliance Air,passengers,2026-10,0.45,lakh_passengers,3,"Market share table, Pax Carried",pdf_table
+2026-10,FLY91,cancellation,2026-10,1.41,percent,2,Cancellation Rate,pdf_chart
+2026-10,FLY91,load_factor,2026-10,79.9,percent,17,"Table 1, passenger load factor",pdf_table
+2026-10,FLY91,market_share,2026-10,0.6,percent,3,"Market share table, Market Share",pdf_table
+2026-10,FLY91,passengers,2026-10,0.75,lakh_passengers,3,"Market share table, Pax Carried",pdf_table
+2026-10,IndiGo,cancellation,2026-10,0.4,percent,2,Cancellation Rate,pdf_chart
+2026-10,IndiGo,load_factor,2026-10,79.9,percent,17,"Table 1, passenger load factor",pdf_table
+2026-10,IndiGo,market_share,2026-10,66.2,percent,3,"Market share table, Market Share",pdf_table
+2026-10,IndiGo,otp,2026-10,86.5,percent,6,OTP at Ten Major Airports,pdf_chart
+2026-10,IndiGo,passengers,2026-10,88.05,lakh_passengers,3,"Market share table, Pax Carried",pdf_table
+2026-10,IndiaOne Air,cancellation,2026-10,6.99,percent,2,Cancellation Rate,pdf_chart
+2026-10,IndiaOne Air,load_factor,2026-10,60.5,percent,17,"Table 1, passenger load factor",pdf_table
+2026-10,IndiaOne Air,market_share,2026-10,0.0,percent,3,"Market share table, Market Share",pdf_table
+2026-10,IndiaOne Air,passengers,2026-10,0.02,lakh_passengers,3,"Market share table, Pax Carried",pdf_table
+2026-10,SpiceJet,cancellation,2026-10,18.0,percent,2,Cancellation Rate,pdf_chart
+2026-10,SpiceJet,load_factor,2026-10,80.5,percent,17,"Table 1, passenger load factor",pdf_table
+2026-10,SpiceJet,market_share,2026-10,1.0,percent,3,"Market share table, Market Share",pdf_table
+2026-10,SpiceJet,otp,2026-10,19.3,percent,6,OTP at Ten Major Airports,pdf_chart
+2026-10,SpiceJet,passengers,2026-10,1.39,lakh_passengers,3,"Market share table, Pax Carried",pdf_table
+2026-10,Star Air,cancellation,2026-10,1.89,percent,2,Cancellation Rate,pdf_chart
+2026-10,Star Air,load_factor,2026-10,73.9,percent,17,"Table 1, passenger load factor",pdf_table
+2026-10,Star Air,market_share,2026-10,0.6,percent,3,"Market share table, Market Share",pdf_table
+2026-10,Star Air,passengers,2026-10,0.73,lakh_passengers,3,"Market share table, Pax Carried",pdf_table

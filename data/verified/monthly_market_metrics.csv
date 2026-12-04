@@ -1,0 +1,13 @@
+month,metric,source_month,value,unit,page,reference,method
+2026-05,cancellation,2026-05,0.55,percent,2,Overall cancellation rate,pdf_text
+2026-05,passengers,2026-05,153.9,lakh_passengers,1,"Passenger Growth, current-year monthly bar",pdf_chart
+2026-06,cancellation,2026-06,0.63,percent,2,Overall cancellation rate,pdf_text
+2026-06,passengers,2026-06,134.64,lakh_passengers,1,"Passenger Growth, current-year monthly bar",pdf_chart
+2026-07,cancellation,2026-07,0.62,percent,2,Overall cancellation rate,pdf_text
+2026-07,passengers,2026-07,120.0,lakh_passengers,1,"Passenger Growth, current-year monthly bar",pdf_chart
+2026-08,cancellation,2026-08,1.04,percent,2,Overall cancellation rate,pdf_text
+2026-08,passengers,2026-08,121.26,lakh_passengers,1,"Passenger Growth, current-year monthly bar",pdf_chart
+2026-09,cancellation,2026-09,1.15,percent,2,Overall cancellation rate,pdf_text
+2026-09,passengers,2026-09,118.23,lakh_passengers,1,"Passenger Growth, current-year monthly bar",pdf_chart
+2026-10,cancellation,2026-10,0.84,percent,2,Overall cancellation rate,pdf_text
+2026-10,passengers,2026-10,132.96,lakh_passengers,1,"Passenger Growth, current-year monthly bar",pdf_chart

@@ -1,0 +1,271 @@
+month,airline,airport,metric,source_month,value,unit,page,reference,method
+2026-05,Air India Group,AMD,otp,2026-05,76.4,percent,7,Airport-wise OTP,pdf_chart
+2026-05,Air India Group,BLR,otp,2026-05,79.8,percent,7,Airport-wise OTP,pdf_chart
+2026-05,Air India Group,BOM,otp,2026-05,70.3,percent,7,Airport-wise OTP,pdf_chart
+2026-05,Air India Group,CCU,otp,2026-05,78.2,percent,7,Airport-wise OTP,pdf_chart
+2026-05,Air India Group,COK,otp,2026-05,71.9,percent,7,Airport-wise OTP,pdf_chart
+2026-05,Air India Group,DEL,otp,2026-05,72.5,percent,7,Airport-wise OTP,pdf_chart
+2026-05,Air India Group,GAU,otp,2026-05,66.4,percent,7,Airport-wise OTP,pdf_chart
+2026-05,Air India Group,HYD,otp,2026-05,81.6,percent,7,Airport-wise OTP,pdf_chart
+2026-05,Air India Group,LKO,otp,2026-05,62.4,percent,7,Airport-wise OTP,pdf_chart
+2026-05,Air India Group,MAA,otp,2026-05,89.5,percent,7,Airport-wise OTP,pdf_chart
+2026-05,Akasa Air,AMD,otp,2026-05,77.8,percent,9,Airport-wise OTP,pdf_chart
+2026-05,Akasa Air,BLR,otp,2026-05,87.6,percent,9,Airport-wise OTP,pdf_chart
+2026-05,Akasa Air,BOM,otp,2026-05,71.3,percent,9,Airport-wise OTP,pdf_chart
+2026-05,Akasa Air,CCU,otp,2026-05,83.5,percent,9,Airport-wise OTP,pdf_chart
+2026-05,Akasa Air,COK,otp,2026-05,87.0,percent,9,Airport-wise OTP,pdf_chart
+2026-05,Akasa Air,DEL,otp,2026-05,69.8,percent,9,Airport-wise OTP,pdf_chart
+2026-05,Akasa Air,GAU,otp,2026-05,71.3,percent,9,Airport-wise OTP,pdf_chart
+2026-05,Akasa Air,HYD,otp,2026-05,93.5,percent,9,Airport-wise OTP,pdf_chart
+2026-05,Akasa Air,LKO,otp,2026-05,88.0,percent,9,Airport-wise OTP,pdf_chart
+2026-05,Akasa Air,MAA,otp,2026-05,86.4,percent,9,Airport-wise OTP,pdf_chart
+2026-05,Alliance Air,AMD,otp,2026-05,46.6,percent,7,Airport-wise OTP,pdf_chart
+2026-05,Alliance Air,BLR,otp,2026-05,70.4,percent,7,Airport-wise OTP,pdf_chart
+2026-05,Alliance Air,BOM,otp,2026-05,55.9,percent,7,Airport-wise OTP,pdf_chart
+2026-05,Alliance Air,CCU,otp,2026-05,53.1,percent,7,Airport-wise OTP,pdf_chart
+2026-05,Alliance Air,COK,otp,2026-05,86.4,percent,7,Airport-wise OTP,pdf_chart
+2026-05,Alliance Air,DEL,otp,2026-05,72.9,percent,7,Airport-wise OTP,pdf_chart
+2026-05,Alliance Air,GAU,otp,2026-05,72.2,percent,7,Airport-wise OTP,pdf_chart
+2026-05,Alliance Air,HYD,otp,2026-05,76.3,percent,7,Airport-wise OTP,pdf_chart
+2026-05,Alliance Air,MAA,otp,2026-05,100.0,percent,7,Airport-wise OTP,pdf_chart
+2026-05,IndiGo,AMD,otp,2026-05,79.7,percent,8,Airport-wise OTP,pdf_chart
+2026-05,IndiGo,BLR,otp,2026-05,84.9,percent,8,Airport-wise OTP,pdf_chart
+2026-05,IndiGo,BOM,otp,2026-05,76.2,percent,8,Airport-wise OTP,pdf_chart
+2026-05,IndiGo,CCU,otp,2026-05,88.8,percent,8,Airport-wise OTP,pdf_chart
+2026-05,IndiGo,COK,otp,2026-05,87.2,percent,8,Airport-wise OTP,pdf_chart
+2026-05,IndiGo,DEL,otp,2026-05,76.3,percent,8,Airport-wise OTP,pdf_chart
+2026-05,IndiGo,GAU,otp,2026-05,81.2,percent,8,Airport-wise OTP,pdf_chart
+2026-05,IndiGo,HYD,otp,2026-05,85.5,percent,8,Airport-wise OTP,pdf_chart
+2026-05,IndiGo,LKO,otp,2026-05,81.0,percent,8,Airport-wise OTP,pdf_chart
+2026-05,IndiGo,MAA,otp,2026-05,93.0,percent,8,Airport-wise OTP,pdf_chart
+2026-05,SpiceJet,AMD,otp,2026-05,9.1,percent,8,Airport-wise OTP,pdf_chart
+2026-05,SpiceJet,BLR,otp,2026-05,16.0,percent,8,Airport-wise OTP,pdf_chart
+2026-05,SpiceJet,BOM,otp,2026-05,14.0,percent,8,Airport-wise OTP,pdf_chart
+2026-05,SpiceJet,CCU,otp,2026-05,5.7,percent,8,Airport-wise OTP,pdf_chart
+2026-05,SpiceJet,DEL,otp,2026-05,39.0,percent,8,Airport-wise OTP,pdf_chart
+2026-05,SpiceJet,GAU,otp,2026-05,33.3,percent,8,Airport-wise OTP,pdf_chart
+2026-05,SpiceJet,HYD,otp,2026-05,13.9,percent,8,Airport-wise OTP,pdf_chart
+2026-05,SpiceJet,MAA,otp,2026-05,83.9,percent,8,Airport-wise OTP,pdf_chart
+2026-06,Air India Group,AMD,otp,2026-06,76.4,percent,7,Airport-wise OTP,pdf_chart
+2026-06,Air India Group,BLR,otp,2026-06,87.0,percent,7,Airport-wise OTP,pdf_chart
+2026-06,Air India Group,BOM,otp,2026-06,85.9,percent,7,Airport-wise OTP,pdf_chart
+2026-06,Air India Group,CCU,otp,2026-06,86.5,percent,7,Airport-wise OTP,pdf_chart
+2026-06,Air India Group,COK,otp,2026-06,75.5,percent,7,Airport-wise OTP,pdf_chart
+2026-06,Air India Group,DEL,otp,2026-06,88.0,percent,7,Airport-wise OTP,pdf_chart
+2026-06,Air India Group,GAU,otp,2026-06,80.1,percent,7,Airport-wise OTP,pdf_chart
+2026-06,Air India Group,HYD,otp,2026-06,87.9,percent,7,Airport-wise OTP,pdf_chart
+2026-06,Air India Group,LKO,otp,2026-06,76.1,percent,7,Airport-wise OTP,pdf_chart
+2026-06,Air India Group,MAA,otp,2026-06,89.4,percent,7,Airport-wise OTP,pdf_chart
+2026-06,Akasa Air,AMD,otp,2026-06,77.8,percent,9,Airport-wise OTP,pdf_chart
+2026-06,Akasa Air,BLR,otp,2026-06,89.9,percent,9,Airport-wise OTP,pdf_chart
+2026-06,Akasa Air,BOM,otp,2026-06,79.7,percent,9,Airport-wise OTP,pdf_chart
+2026-06,Akasa Air,CCU,otp,2026-06,84.3,percent,9,Airport-wise OTP,pdf_chart
+2026-06,Akasa Air,COK,otp,2026-06,85.9,percent,9,Airport-wise OTP,pdf_chart
+2026-06,Akasa Air,DEL,otp,2026-06,77.6,percent,9,Airport-wise OTP,pdf_chart
+2026-06,Akasa Air,GAU,otp,2026-06,63.5,percent,9,Airport-wise OTP,pdf_chart
+2026-06,Akasa Air,HYD,otp,2026-06,93.3,percent,9,Airport-wise OTP,pdf_chart
+2026-06,Akasa Air,LKO,otp,2026-06,94.1,percent,9,Airport-wise OTP,pdf_chart
+2026-06,Akasa Air,MAA,otp,2026-06,91.0,percent,9,Airport-wise OTP,pdf_chart
+2026-06,Alliance Air,AMD,otp,2026-06,46.6,percent,7,Airport-wise OTP,pdf_chart
+2026-06,Alliance Air,BLR,otp,2026-06,81.6,percent,7,Airport-wise OTP,pdf_chart
+2026-06,Alliance Air,BOM,otp,2026-06,75.8,percent,7,Airport-wise OTP,pdf_chart
+2026-06,Alliance Air,CCU,otp,2026-06,64.6,percent,7,Airport-wise OTP,pdf_chart
+2026-06,Alliance Air,COK,otp,2026-06,94.0,percent,7,Airport-wise OTP,pdf_chart
+2026-06,Alliance Air,DEL,otp,2026-06,75.8,percent,7,Airport-wise OTP,pdf_chart
+2026-06,Alliance Air,GAU,otp,2026-06,51.9,percent,7,Airport-wise OTP,pdf_chart
+2026-06,Alliance Air,HYD,otp,2026-06,81.7,percent,7,Airport-wise OTP,pdf_chart
+2026-06,Alliance Air,MAA,otp,2026-06,72.7,percent,7,Airport-wise OTP,pdf_chart
+2026-06,IndiGo,AMD,otp,2026-06,79.7,percent,8,Airport-wise OTP,pdf_chart
+2026-06,IndiGo,BLR,otp,2026-06,92.1,percent,8,Airport-wise OTP,pdf_chart
+2026-06,IndiGo,BOM,otp,2026-06,89.3,percent,8,Airport-wise OTP,pdf_chart
+2026-06,IndiGo,CCU,otp,2026-06,91.1,percent,8,Airport-wise OTP,pdf_chart
+2026-06,IndiGo,COK,otp,2026-06,93.6,percent,8,Airport-wise OTP,pdf_chart
+2026-06,IndiGo,DEL,otp,2026-06,85.6,percent,8,Airport-wise OTP,pdf_chart
+2026-06,IndiGo,GAU,otp,2026-06,85.7,percent,8,Airport-wise OTP,pdf_chart
+2026-06,IndiGo,HYD,otp,2026-06,90.8,percent,8,Airport-wise OTP,pdf_chart
+2026-06,IndiGo,LKO,otp,2026-06,88.0,percent,8,Airport-wise OTP,pdf_chart
+2026-06,IndiGo,MAA,otp,2026-06,96.5,percent,8,Airport-wise OTP,pdf_chart
+2026-06,SpiceJet,AMD,otp,2026-06,9.1,percent,8,Airport-wise OTP,pdf_chart
+2026-06,SpiceJet,BLR,otp,2026-06,18.1,percent,8,Airport-wise OTP,pdf_chart
+2026-06,SpiceJet,BOM,otp,2026-06,27.2,percent,8,Airport-wise OTP,pdf_chart
+2026-06,SpiceJet,CCU,otp,2026-06,13.3,percent,8,Airport-wise OTP,pdf_chart
+2026-06,SpiceJet,COK,otp,2026-06,80.0,percent,8,Airport-wise OTP,pdf_chart
+2026-06,SpiceJet,DEL,otp,2026-06,42.2,percent,8,Airport-wise OTP,pdf_chart
+2026-06,SpiceJet,MAA,otp,2026-06,0.0,percent,8,Airport-wise OTP,pdf_chart
+2026-07,Air India Group,AMD,otp,2026-07,89.7,percent,7,Airport-wise OTP,pdf_chart
+2026-07,Air India Group,BLR,otp,2026-07,92.3,percent,7,Airport-wise OTP,pdf_chart
+2026-07,Air India Group,BOM,otp,2026-07,86.8,percent,7,Airport-wise OTP,pdf_chart
+2026-07,Air India Group,CCU,otp,2026-07,87.7,percent,7,Airport-wise OTP,pdf_chart
+2026-07,Air India Group,COK,otp,2026-07,81.9,percent,7,Airport-wise OTP,pdf_chart
+2026-07,Air India Group,DEL,otp,2026-07,89.4,percent,7,Airport-wise OTP,pdf_chart
+2026-07,Air India Group,GAU,otp,2026-07,73.4,percent,7,Airport-wise OTP,pdf_chart
+2026-07,Air India Group,HYD,otp,2026-07,90.9,percent,7,Airport-wise OTP,pdf_chart
+2026-07,Air India Group,LKO,otp,2026-07,84.5,percent,7,Airport-wise OTP,pdf_chart
+2026-07,Air India Group,MAA,otp,2026-07,93.6,percent,7,Airport-wise OTP,pdf_chart
+2026-07,Akasa Air,AMD,otp,2026-07,94.7,percent,9,Airport-wise OTP,pdf_chart
+2026-07,Akasa Air,BLR,otp,2026-07,95.6,percent,9,Airport-wise OTP,pdf_chart
+2026-07,Akasa Air,BOM,otp,2026-07,89.3,percent,9,Airport-wise OTP,pdf_chart
+2026-07,Akasa Air,CCU,otp,2026-07,85.7,percent,9,Airport-wise OTP,pdf_chart
+2026-07,Akasa Air,COK,otp,2026-07,94.0,percent,9,Airport-wise OTP,pdf_chart
+2026-07,Akasa Air,DEL,otp,2026-07,88.8,percent,9,Airport-wise OTP,pdf_chart
+2026-07,Akasa Air,GAU,otp,2026-07,77.4,percent,9,Airport-wise OTP,pdf_chart
+2026-07,Akasa Air,HYD,otp,2026-07,100.0,percent,9,Airport-wise OTP,pdf_chart
+2026-07,Akasa Air,LKO,otp,2026-07,92.3,percent,9,Airport-wise OTP,pdf_chart
+2026-07,Akasa Air,MAA,otp,2026-07,100.0,percent,9,Airport-wise OTP,pdf_chart
+2026-07,Alliance Air,AMD,otp,2026-07,67.7,percent,7,Airport-wise OTP,pdf_chart
+2026-07,Alliance Air,BLR,otp,2026-07,81.9,percent,7,Airport-wise OTP,pdf_chart
+2026-07,Alliance Air,BOM,otp,2026-07,68.5,percent,7,Airport-wise OTP,pdf_chart
+2026-07,Alliance Air,CCU,otp,2026-07,59.0,percent,7,Airport-wise OTP,pdf_chart
+2026-07,Alliance Air,COK,otp,2026-07,93.5,percent,7,Airport-wise OTP,pdf_chart
+2026-07,Alliance Air,DEL,otp,2026-07,80.9,percent,7,Airport-wise OTP,pdf_chart
+2026-07,Alliance Air,GAU,otp,2026-07,53.8,percent,7,Airport-wise OTP,pdf_chart
+2026-07,Alliance Air,HYD,otp,2026-07,85.6,percent,7,Airport-wise OTP,pdf_chart
+2026-07,Alliance Air,MAA,otp,2026-07,100.0,percent,7,Airport-wise OTP,pdf_chart
+2026-07,IndiGo,AMD,otp,2026-07,88.7,percent,8,Airport-wise OTP,pdf_chart
+2026-07,IndiGo,BLR,otp,2026-07,95.4,percent,8,Airport-wise OTP,pdf_chart
+2026-07,IndiGo,BOM,otp,2026-07,84.5,percent,8,Airport-wise OTP,pdf_chart
+2026-07,IndiGo,CCU,otp,2026-07,94.8,percent,8,Airport-wise OTP,pdf_chart
+2026-07,IndiGo,COK,otp,2026-07,92.4,percent,8,Airport-wise OTP,pdf_chart
+2026-07,IndiGo,DEL,otp,2026-07,89.4,percent,8,Airport-wise OTP,pdf_chart
+2026-07,IndiGo,GAU,otp,2026-07,83.2,percent,8,Airport-wise OTP,pdf_chart
+2026-07,IndiGo,HYD,otp,2026-07,92.7,percent,8,Airport-wise OTP,pdf_chart
+2026-07,IndiGo,LKO,otp,2026-07,88.7,percent,8,Airport-wise OTP,pdf_chart
+2026-07,IndiGo,MAA,otp,2026-07,97.3,percent,8,Airport-wise OTP,pdf_chart
+2026-07,SpiceJet,AMD,otp,2026-07,0.0,percent,8,Airport-wise OTP,pdf_chart
+2026-07,SpiceJet,BLR,otp,2026-07,41.2,percent,8,Airport-wise OTP,pdf_chart
+2026-07,SpiceJet,BOM,otp,2026-07,24.9,percent,8,Airport-wise OTP,pdf_chart
+2026-07,SpiceJet,CCU,otp,2026-07,5.9,percent,8,Airport-wise OTP,pdf_chart
+2026-07,SpiceJet,COK,otp,2026-07,12.5,percent,8,Airport-wise OTP,pdf_chart
+2026-07,SpiceJet,DEL,otp,2026-07,40.9,percent,8,Airport-wise OTP,pdf_chart
+2026-08,Air India Group,AMD,otp,2026-08,86.6,percent,7,Airport-wise OTP,pdf_chart
+2026-08,Air India Group,BLR,otp,2026-08,87.3,percent,7,Airport-wise OTP,pdf_chart
+2026-08,Air India Group,BOM,otp,2026-08,85.1,percent,7,Airport-wise OTP,pdf_chart
+2026-08,Air India Group,CCU,otp,2026-08,86.1,percent,7,Airport-wise OTP,pdf_chart
+2026-08,Air India Group,COK,otp,2026-08,68.1,percent,7,Airport-wise OTP,pdf_chart
+2026-08,Air India Group,DEL,otp,2026-08,82.4,percent,7,Airport-wise OTP,pdf_chart
+2026-08,Air India Group,GAU,otp,2026-08,85.4,percent,7,Airport-wise OTP,pdf_chart
+2026-08,Air India Group,HYD,otp,2026-08,88.3,percent,7,Airport-wise OTP,pdf_chart
+2026-08,Air India Group,LKO,otp,2026-08,71.7,percent,7,Airport-wise OTP,pdf_chart
+2026-08,Air India Group,MAA,otp,2026-08,92.6,percent,7,Airport-wise OTP,pdf_chart
+2026-08,Akasa Air,AMD,otp,2026-08,98.4,percent,9,Airport-wise OTP,pdf_chart
+2026-08,Akasa Air,BLR,otp,2026-08,96.4,percent,9,Airport-wise OTP,pdf_chart
+2026-08,Akasa Air,BOM,otp,2026-08,87.5,percent,9,Airport-wise OTP,pdf_chart
+2026-08,Akasa Air,CCU,otp,2026-08,85.2,percent,9,Airport-wise OTP,pdf_chart
+2026-08,Akasa Air,COK,otp,2026-08,94.0,percent,9,Airport-wise OTP,pdf_chart
+2026-08,Akasa Air,DEL,otp,2026-08,87.4,percent,9,Airport-wise OTP,pdf_chart
+2026-08,Akasa Air,GAU,otp,2026-08,95.2,percent,9,Airport-wise OTP,pdf_chart
+2026-08,Akasa Air,HYD,otp,2026-08,96.8,percent,9,Airport-wise OTP,pdf_chart
+2026-08,Akasa Air,LKO,otp,2026-08,88.9,percent,9,Airport-wise OTP,pdf_chart
+2026-08,Akasa Air,MAA,otp,2026-08,90.0,percent,9,Airport-wise OTP,pdf_chart
+2026-08,Alliance Air,AMD,otp,2026-08,80.6,percent,7,Airport-wise OTP,pdf_chart
+2026-08,Alliance Air,BLR,otp,2026-08,76.8,percent,7,Airport-wise OTP,pdf_chart
+2026-08,Alliance Air,BOM,otp,2026-08,67.8,percent,7,Airport-wise OTP,pdf_chart
+2026-08,Alliance Air,CCU,otp,2026-08,64.4,percent,7,Airport-wise OTP,pdf_chart
+2026-08,Alliance Air,COK,otp,2026-08,76.9,percent,7,Airport-wise OTP,pdf_chart
+2026-08,Alliance Air,DEL,otp,2026-08,66.7,percent,7,Airport-wise OTP,pdf_chart
+2026-08,Alliance Air,HYD,otp,2026-08,83.0,percent,7,Airport-wise OTP,pdf_chart
+2026-08,Alliance Air,MAA,otp,2026-08,92.3,percent,7,Airport-wise OTP,pdf_chart
+2026-08,IndiGo,AMD,otp,2026-08,92.2,percent,8,Airport-wise OTP,pdf_chart
+2026-08,IndiGo,BLR,otp,2026-08,94.7,percent,8,Airport-wise OTP,pdf_chart
+2026-08,IndiGo,BOM,otp,2026-08,90.3,percent,8,Airport-wise OTP,pdf_chart
+2026-08,IndiGo,CCU,otp,2026-08,94.0,percent,8,Airport-wise OTP,pdf_chart
+2026-08,IndiGo,COK,otp,2026-08,92.4,percent,8,Airport-wise OTP,pdf_chart
+2026-08,IndiGo,DEL,otp,2026-08,87.7,percent,8,Airport-wise OTP,pdf_chart
+2026-08,IndiGo,GAU,otp,2026-08,80.9,percent,8,Airport-wise OTP,pdf_chart
+2026-08,IndiGo,HYD,otp,2026-08,93.9,percent,8,Airport-wise OTP,pdf_chart
+2026-08,IndiGo,LKO,otp,2026-08,88.6,percent,8,Airport-wise OTP,pdf_chart
+2026-08,IndiGo,MAA,otp,2026-08,94.8,percent,8,Airport-wise OTP,pdf_chart
+2026-08,SpiceJet,AMD,otp,2026-08,0.0,percent,8,Airport-wise OTP,pdf_chart
+2026-08,SpiceJet,BLR,otp,2026-08,18.2,percent,8,Airport-wise OTP,pdf_chart
+2026-08,SpiceJet,BOM,otp,2026-08,9.1,percent,8,Airport-wise OTP,pdf_chart
+2026-08,SpiceJet,CCU,otp,2026-08,0.0,percent,8,Airport-wise OTP,pdf_chart
+2026-08,SpiceJet,COK,otp,2026-08,4.5,percent,8,Airport-wise OTP,pdf_chart
+2026-08,SpiceJet,DEL,otp,2026-08,24.3,percent,8,Airport-wise OTP,pdf_chart
+2026-09,Air India Group,AMD,otp,2026-09,84.6,percent,7,Airport-wise OTP,pdf_chart
+2026-09,Air India Group,BLR,otp,2026-09,84.4,percent,7,Airport-wise OTP,pdf_chart
+2026-09,Air India Group,BOM,otp,2026-09,82.4,percent,7,Airport-wise OTP,pdf_chart
+2026-09,Air India Group,CCU,otp,2026-09,80.7,percent,7,Airport-wise OTP,pdf_chart
+2026-09,Air India Group,COK,otp,2026-09,67.7,percent,7,Airport-wise OTP,pdf_chart
+2026-09,Air India Group,DEL,otp,2026-09,80.0,percent,7,Airport-wise OTP,pdf_chart
+2026-09,Air India Group,GAU,otp,2026-09,76.3,percent,7,Airport-wise OTP,pdf_chart
+2026-09,Air India Group,HYD,otp,2026-09,90.0,percent,7,Airport-wise OTP,pdf_chart
+2026-09,Air India Group,LKO,otp,2026-09,75.6,percent,7,Airport-wise OTP,pdf_chart
+2026-09,Air India Group,MAA,otp,2026-09,93.1,percent,7,Airport-wise OTP,pdf_chart
+2026-09,Akasa Air,AMD,otp,2026-09,98.0,percent,9,Airport-wise OTP,pdf_chart
+2026-09,Akasa Air,BLR,otp,2026-09,95.5,percent,9,Airport-wise OTP,pdf_chart
+2026-09,Akasa Air,BOM,otp,2026-09,88.0,percent,9,Airport-wise OTP,pdf_chart
+2026-09,Akasa Air,CCU,otp,2026-09,91.1,percent,9,Airport-wise OTP,pdf_chart
+2026-09,Akasa Air,COK,otp,2026-09,98.1,percent,9,Airport-wise OTP,pdf_chart
+2026-09,Akasa Air,DEL,otp,2026-09,86.7,percent,9,Airport-wise OTP,pdf_chart
+2026-09,Akasa Air,GAU,otp,2026-09,95.1,percent,9,Airport-wise OTP,pdf_chart
+2026-09,Akasa Air,HYD,otp,2026-09,95.0,percent,9,Airport-wise OTP,pdf_chart
+2026-09,Akasa Air,LKO,otp,2026-09,92.8,percent,9,Airport-wise OTP,pdf_chart
+2026-09,Akasa Air,MAA,otp,2026-09,87.2,percent,9,Airport-wise OTP,pdf_chart
+2026-09,Alliance Air,AMD,otp,2026-09,88.6,percent,7,Airport-wise OTP,pdf_chart
+2026-09,Alliance Air,BLR,otp,2026-09,77.0,percent,7,Airport-wise OTP,pdf_chart
+2026-09,Alliance Air,BOM,otp,2026-09,77.1,percent,7,Airport-wise OTP,pdf_chart
+2026-09,Alliance Air,CCU,otp,2026-09,71.0,percent,7,Airport-wise OTP,pdf_chart
+2026-09,Alliance Air,COK,otp,2026-09,81.6,percent,7,Airport-wise OTP,pdf_chart
+2026-09,Alliance Air,DEL,otp,2026-09,61.5,percent,7,Airport-wise OTP,pdf_chart
+2026-09,Alliance Air,GAU,otp,2026-09,59.7,percent,7,Airport-wise OTP,pdf_chart
+2026-09,Alliance Air,HYD,otp,2026-09,82.8,percent,7,Airport-wise OTP,pdf_chart
+2026-09,Alliance Air,MAA,otp,2026-09,92.3,percent,7,Airport-wise OTP,pdf_chart
+2026-09,IndiGo,AMD,otp,2026-09,92.2,percent,8,Airport-wise OTP,pdf_chart
+2026-09,IndiGo,BLR,otp,2026-09,94.4,percent,8,Airport-wise OTP,pdf_chart
+2026-09,IndiGo,BOM,otp,2026-09,86.4,percent,8,Airport-wise OTP,pdf_chart
+2026-09,IndiGo,CCU,otp,2026-09,92.2,percent,8,Airport-wise OTP,pdf_chart
+2026-09,IndiGo,COK,otp,2026-09,95.2,percent,8,Airport-wise OTP,pdf_chart
+2026-09,IndiGo,DEL,otp,2026-09,88.2,percent,8,Airport-wise OTP,pdf_chart
+2026-09,IndiGo,GAU,otp,2026-09,86.8,percent,8,Airport-wise OTP,pdf_chart
+2026-09,IndiGo,HYD,otp,2026-09,92.8,percent,8,Airport-wise OTP,pdf_chart
+2026-09,IndiGo,LKO,otp,2026-09,89.1,percent,8,Airport-wise OTP,pdf_chart
+2026-09,IndiGo,MAA,otp,2026-09,95.9,percent,8,Airport-wise OTP,pdf_chart
+2026-09,SpiceJet,BOM,otp,2026-09,0.0,percent,8,Airport-wise OTP,pdf_chart
+2026-09,SpiceJet,CCU,otp,2026-09,20.0,percent,8,Airport-wise OTP,pdf_chart
+2026-09,SpiceJet,COK,otp,2026-09,0.0,percent,8,Airport-wise OTP,pdf_chart
+2026-09,SpiceJet,DEL,otp,2026-09,21.0,percent,8,Airport-wise OTP,pdf_chart
+2026-10,Air India Group,AMD,otp,2026-10,86.3,percent,7,Airport-wise OTP,pdf_chart
+2026-10,Air India Group,BLR,otp,2026-10,88.4,percent,7,Airport-wise OTP,pdf_chart
+2026-10,Air India Group,BOM,otp,2026-10,73.8,percent,7,Airport-wise OTP,pdf_chart
+2026-10,Air India Group,CCU,otp,2026-10,83.2,percent,7,Airport-wise OTP,pdf_chart
+2026-10,Air India Group,COK,otp,2026-10,64.5,percent,7,Airport-wise OTP,pdf_chart
+2026-10,Air India Group,DEL,otp,2026-10,83.4,percent,7,Airport-wise OTP,pdf_chart
+2026-10,Air India Group,GAU,otp,2026-10,83.7,percent,7,Airport-wise OTP,pdf_chart
+2026-10,Air India Group,HYD,otp,2026-10,87.8,percent,7,Airport-wise OTP,pdf_chart
+2026-10,Air India Group,LKO,otp,2026-10,77.9,percent,7,Airport-wise OTP,pdf_chart
+2026-10,Air India Group,MAA,otp,2026-10,95.7,percent,7,Airport-wise OTP,pdf_chart
+2026-10,Akasa Air,AMD,otp,2026-10,88.1,percent,9,Airport-wise OTP,pdf_chart
+2026-10,Akasa Air,BLR,otp,2026-10,89.6,percent,9,Airport-wise OTP,pdf_chart
+2026-10,Akasa Air,BOM,otp,2026-10,75.3,percent,9,Airport-wise OTP,pdf_chart
+2026-10,Akasa Air,CCU,otp,2026-10,88.8,percent,9,Airport-wise OTP,pdf_chart
+2026-10,Akasa Air,COK,otp,2026-10,100.0,percent,9,Airport-wise OTP,pdf_chart
+2026-10,Akasa Air,DEL,otp,2026-10,79.3,percent,9,Airport-wise OTP,pdf_chart
+2026-10,Akasa Air,GAU,otp,2026-10,73.0,percent,9,Airport-wise OTP,pdf_chart
+2026-10,Akasa Air,HYD,otp,2026-10,91.8,percent,9,Airport-wise OTP,pdf_chart
+2026-10,Akasa Air,LKO,otp,2026-10,90.7,percent,9,Airport-wise OTP,pdf_chart
+2026-10,Akasa Air,MAA,otp,2026-10,93.1,percent,9,Airport-wise OTP,pdf_chart
+2026-10,Alliance Air,AMD,otp,2026-10,67.8,percent,7,Airport-wise OTP,pdf_chart
+2026-10,Alliance Air,BLR,otp,2026-10,57.5,percent,7,Airport-wise OTP,pdf_chart
+2026-10,Alliance Air,BOM,otp,2026-10,42.9,percent,7,Airport-wise OTP,pdf_chart
+2026-10,Alliance Air,CCU,otp,2026-10,52.9,percent,7,Airport-wise OTP,pdf_chart
+2026-10,Alliance Air,COK,otp,2026-10,54.7,percent,7,Airport-wise OTP,pdf_chart
+2026-10,Alliance Air,DEL,otp,2026-10,66.1,percent,7,Airport-wise OTP,pdf_chart
+2026-10,Alliance Air,GAU,otp,2026-10,74.1,percent,7,Airport-wise OTP,pdf_chart
+2026-10,Alliance Air,HYD,otp,2026-10,45.7,percent,7,Airport-wise OTP,pdf_chart
+2026-10,Alliance Air,MAA,otp,2026-10,41.7,percent,7,Airport-wise OTP,pdf_chart
+2026-10,IndiGo,AMD,otp,2026-10,88.8,percent,8,Airport-wise OTP,pdf_chart
+2026-10,IndiGo,BLR,otp,2026-10,88.9,percent,8,Airport-wise OTP,pdf_chart
+2026-10,IndiGo,BOM,otp,2026-10,76.1,percent,8,Airport-wise OTP,pdf_chart
+2026-10,IndiGo,CCU,otp,2026-10,89.5,percent,8,Airport-wise OTP,pdf_chart
+2026-10,IndiGo,COK,otp,2026-10,91.2,percent,8,Airport-wise OTP,pdf_chart
+2026-10,IndiGo,DEL,otp,2026-10,84.1,percent,8,Airport-wise OTP,pdf_chart
+2026-10,IndiGo,GAU,otp,2026-10,86.1,percent,8,Airport-wise OTP,pdf_chart
+2026-10,IndiGo,HYD,otp,2026-10,87.8,percent,8,Airport-wise OTP,pdf_chart
+2026-10,IndiGo,LKO,otp,2026-10,83.1,percent,8,Airport-wise OTP,pdf_chart
+2026-10,IndiGo,MAA,otp,2026-10,96.6,percent,8,Airport-wise OTP,pdf_chart
+2026-10,SpiceJet,BLR,otp,2026-10,2.0,percent,8,Airport-wise OTP,pdf_chart
+2026-10,SpiceJet,BOM,otp,2026-10,7.3,percent,8,Airport-wise OTP,pdf_chart
+2026-10,SpiceJet,CCU,otp,2026-10,13.3,percent,8,Airport-wise OTP,pdf_chart
+2026-10,SpiceJet,COK,otp,2026-10,0.0,percent,8,Airport-wise OTP,pdf_chart
+2026-10,SpiceJet,DEL,otp,2026-10,30.9,percent,8,Airport-wise OTP,pdf_chart
+2026-10,SpiceJet,LKO,otp,2026-10,0.0,percent,8,Airport-wise OTP,pdf_chart

@@ -1,0 +1,3 @@
+month,grain,airline,airport,metric,source_month,value,unit,page,reference,method,reason
+2026-08,airline_airport,Alliance Air,GAU,otp,2026-08,63.5,percent,7,Airport-wise OTP,pdf_chart,duplicate_key
+2026-08,airline_airport,Alliance Air,GAU,otp,2026-08,92.0,percent,7,Airport-wise OTP,pdf_chart,duplicate_key

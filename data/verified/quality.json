@@ -1,0 +1,33 @@
+{
+  "source_records": 1502,
+  "current_source_records": 566,
+  "historical_records_audited": 936,
+  "accepted_records": 564,
+  "rejected_records": 2,
+  "duplicate_records": 2,
+  "missing_field_records": 0,
+  "months": [
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10"
+  ],
+  "missing_months": [],
+  "published_airline_airport_gaps": 29,
+  "quarantined_airline_airport_gaps": 1,
+  "unexplained_gaps": [],
+  "unexpected_keys": [],
+  "unexplained_rejections": 0,
+  "report_counts": {
+    "airline": 222,
+    "airline_airport": 270,
+    "airport": 60,
+    "market": 12
+  },
+  "reports": 6,
+  "airlines": 8,
+  "airports": 10,
+  "later_table_differences": 5
+}
